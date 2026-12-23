@@ -13,7 +13,7 @@ Uma interface personalizada e pronta para usar no app de desktop do [T3 Code](ht
 - **Inbox:** só as threads que esperam a sua atenção.
 - **Tasks e Notes:** tarefas por projeto e space, que viram threads ou entram no chat, e anotações.
 - **Skills & MCPs:** skills por grupo, autor e tag, com contagem de uso e aviso de versão nova. Também liga e desliga servidores MCP.
-- **Caffeine:** mantém o computador acordado enquanto os agentes trabalham.
+- **Caffeine:** um botão que mantém o computador acordado, por exemplo enquanto os agentes trabalham.
 - **Dois temas:** Névoa, com serras e neblina, e Mata, com araucárias.
 
 Projeto pessoal e não oficial, sem vínculo com a T3 Tools. Só a interface muda: o app continua sendo o original.
