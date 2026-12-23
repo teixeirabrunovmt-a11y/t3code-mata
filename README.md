@@ -1,6 +1,22 @@
-# T3 Code com os temas Névoa e Mata, pronto para usar
+# T3 Code com captains, spaces e o tema Névoa
 
-Interface personalizada para o app de desktop do [T3 Code](https://github.com/pingdotgg/t3code), já montada. Tem Spaces, Inbox, captains, Tasks, Notes, Skills & MCPs, Caffeine e dois temas: Névoa (serras com neblina) e Mata (floresta com araucárias). É um projeto pessoal, não oficial.
+Uma interface personalizada e pronta para usar no app de desktop do [T3 Code](https://github.com/pingdotgg/t3code), para quem toca vários projetos e agentes ao mesmo tempo.
+
+![Tela do T3 Code no tema Névoa, com um captain e as threads dele](tela.png)
+
+*Tela com dados de exemplo.*
+
+## O que ela acrescenta
+
+- **Spaces:** separa os projetos por contexto, como trabalho e casa, e avisa quando algo termina ou precisa de você.
+- **Captains:** agentes que cuidam de projetos. Você conversa com um, e ele abre e acompanha as outras threads.
+- **Inbox:** só as threads que esperam a sua atenção.
+- **Tasks e Notes:** tarefas por projeto e space, que viram threads ou entram no chat, e anotações.
+- **Skills & MCPs:** skills por grupo, autor e tag, com contagem de uso e aviso de versão nova. Também liga e desliga servidores MCP.
+- **Caffeine:** mantém o computador acordado enquanto os agentes trabalham.
+- **Dois temas:** Névoa, com serras e neblina, e Mata, com araucárias.
+
+Projeto pessoal e não oficial, sem vínculo com a T3 Tools. Só a interface muda: o app continua sendo o original.
 
 Feita para o T3 Code **0.1.17**. Confira a sua versão em **About T3 Code**: em outra, algo pode não funcionar.
 
