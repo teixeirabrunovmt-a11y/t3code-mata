@@ -1,2 +1,0 @@
-import{DR as e,yO as t}from"./ownerWindow-D6KRcrNg.js";import{Fl as n}from"./main-BCmU2-v2.js";import{n as r,t as i}from"./authRedirect-Bp_PjG-e.js";var a=e();function o(){let e=(0,a.c)(2),o=n(),s;return e[0]===o?s=e[1]:(s={openAuthPrompt:()=>{o.status===`error`?r():o.openSignIn(i(window.location.href,t))}},e[0]=o,e[1]=s),s}export{o as t};
-//# sourceMappingURL=useT3ConnectAuthPrompt-Bv317MXx.js.map

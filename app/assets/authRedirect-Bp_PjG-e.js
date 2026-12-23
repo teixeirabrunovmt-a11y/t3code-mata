@@ -1,2 +1,0 @@
-import{Fl as e}from"./main-BCmU2-v2.js";function t(){return e().status===`error`}function n(){window.location.reload()}function r(e,t){if(t){let t=new URL(e);return t.pathname=`/`,t.search=``,{forceRedirectUrl:t.toString(),signUpForceRedirectUrl:t.toString()}}return{forceRedirectUrl:e,signUpForceRedirectUrl:e}}export{n,t as r,r as t};
-//# sourceMappingURL=authRedirect-Bp_PjG-e.js.map

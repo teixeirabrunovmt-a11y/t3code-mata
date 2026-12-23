@@ -1,6 +1,6 @@
 # T3 Code com os temas Névoa e Mata, pronto para usar
 
-Interface personalizada para o app de desktop do [T3 Code](https://github.com/pingdotgg/t3code), já montada. Tem Spaces, Inbox, bots, Tasks, Notes, Skills & MCPs, Caffeine e dois temas: Névoa (serras com neblina) e Mata (floresta com araucárias). É um projeto pessoal, não oficial.
+Interface personalizada para o app de desktop do [T3 Code](https://github.com/pingdotgg/t3code), já montada. Tem Spaces, Inbox, captains, Tasks, Notes, Skills & MCPs, Caffeine e dois temas: Névoa (serras com neblina) e Mata (floresta com araucárias). É um projeto pessoal, não oficial.
 
 Feita para o T3 Code **0.1.17**. Confira a sua versão em **About T3 Code**: em outra, algo pode não funcionar.
 
@@ -22,7 +22,7 @@ Feita para o T3 Code **0.1.17**. Confira a sua versão em **About T3 Code**: em 
 
 Não mova nem apague a pasta depois: o T3 Code abre a interface a partir dela. Para voltar à interface original, use o mesmo menu **View**.
 
-Spaces, bots, tarefas e anotações ficam guardados em cada computador e começam vazios.
+Spaces, captains, tarefas, anotações, grupos e tags de skills ficam guardados em cada computador e começam vazios.
 
 ## Atualizar
 
@@ -33,6 +33,30 @@ Copy-Item tema\* "$HOME\.t3\userdata\themes"
 ```
 
 A janela do T3 Code recarrega sozinha. Se um tema novo não aparecer na lista, reinicie o app.
+
+## Captains
+
+Um captain é um agente que cuida de projetos: você conversa com ele, e ele abre e acompanha outras threads. Crie em **New captain**, na barra lateral, com um nome, um rosto e os projetos. Ele pergunta antes de fazer merge ou publicar.
+
+## O painel de skills
+
+Dois scripts em `skills/` alimentam o painel Skills & MCPs. Rode os dois uma vez por dia, com uma automação do T3 Code. Nenhum muda as skills.
+
+- `node skills/skill-usage.mjs`: conta quantas vezes cada skill foi usada. `--skip <palavra>` ignora as conversas de pastas com essa palavra.
+- `node skills/skill-updates.mjs`: identifica o autor de cada skill e confere se há versão nova. Precisa do `git`.
+
+O autor vem do `npx skills add`. Para skills instaladas de outro jeito, escreva `~/.t3/scratch/skill-sources.json`:
+
+```json
+{
+  "skills": {
+    "minha-skill": { "source": "dono/repo", "name": "nome-la", "author": "Nome que aparece" }
+  },
+  "unmanaged": ["skill-que-um-app-atualiza"]
+}
+```
+
+`name` e `author` são opcionais. Para sugerir grupos no painel, escreva `~/.t3/scratch/skill-groups.json` com `{ "version": 1, "id": "1", "groups": [{ "name": "Design", "skills": ["impeccable"] }] }`.
 
 ## Código e licença
 
