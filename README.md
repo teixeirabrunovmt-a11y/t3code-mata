@@ -1,20 +1,20 @@
-# T3 Code com captains, spaces e o tema Névoa
+# T3 Code com captains, spaces e o tema Vidro
 
 Uma interface personalizada e pronta para usar no app de desktop do [T3 Code](https://github.com/pingdotgg/t3code), para quem toca vários projetos e agentes ao mesmo tempo.
 
-![Tela do T3 Code no tema Névoa, com um captain e as threads dele](tela.png)
+![Tela do T3 Code no tema Vidro, com o menu Call captain aberto em uma thread](tela.png)
 
 *Tela com dados de exemplo.*
 
 ## O que ela acrescenta
 
 - **Spaces:** separa os projetos por contexto, como trabalho e casa, e avisa quando algo termina ou precisa de você.
-- **Captains:** agentes que cuidam de projetos. Você conversa com um, e ele abre e acompanha as outras threads.
+- **Captains:** chame um em qualquer thread para levar o trabalho até o fim, conferir o resultado ou dividir em partes. Não há nada para configurar.
 - **Inbox:** só as threads que esperam a sua atenção.
 - **Tasks e Notes:** tarefas por projeto e space, que viram threads ou entram no chat, e anotações.
 - **Skills & MCPs:** skills por grupo, autor e tag, com contagem de uso e aviso de versão nova. Também liga e desliga servidores MCP.
 - **Caffeine:** um botão que mantém o computador acordado, por exemplo enquanto os agentes trabalham.
-- **Dois temas:** Névoa, com serras e neblina, e Mata, com araucárias.
+- **Três temas:** Vidro, com menus de vidro sobre um vale desfocado, Névoa, com serras e neblina, e Mata, com araucárias.
 
 Projeto pessoal e não oficial, sem vínculo com a T3 Tools. Só a interface muda: o app continua sendo o original.
 
@@ -33,7 +33,7 @@ Feita para o T3 Code **0.1.17**. Confira a sua versão em **About T3 Code**: em 
    ```
 
 3. No T3 Code, aperte **Alt**, abra **View → Use Custom Frontend…**, escolha a pasta `app` de dentro de `t3code-mata` e clique em **Trust and Use**.
-4. Em **Settings → Appearance**, escolha **Névoa** ou **Mata**.
+4. Em **Settings → Appearance**, escolha **Vidro**, **Névoa** ou **Mata**.
 5. Opcional: no atalho do T3 Code, use **Propriedades → Alterar ícone** e escolha `nevoa-t3.ico`. O `mata-t3.ico` é a versão com árvores.
 
 Não mova nem apague a pasta depois: o T3 Code abre a interface a partir dela. Para voltar à interface original, use o mesmo menu **View**.
@@ -52,7 +52,11 @@ A janela do T3 Code recarrega sozinha. Se um tema novo não aparecer na lista, r
 
 ## Captains
 
-Um captain é um agente que cuida de projetos: você conversa com ele, e ele abre e acompanha outras threads. Crie em **New captain**, na barra lateral, com um nome, um rosto e os projetos. Ele pergunta antes de fazer merge ou publicar.
+Você trabalha direto nas threads e chama um captain quando quer que ele leve algo até o fim. Em qualquer thread, clique em **Call captain** e escolha: levar até o fim, conferir o resultado, dividir em partes ou outra coisa. O pedido fica pronto na conversa do captain, e só vai quando você enviar.
+
+Não há nada para configurar: o primeiro clique cria o captain daquele projeto. Para mudar nome, cor, modelo ou instruções, clique com o botão direito no elmo dele. Ele é instruído a perguntar antes de fazer merge ou publicar.
+
+O elmo mostra o estado: olha de um lado para o outro quando está trabalhando, encara você com os olhos coral quando precisa de algo e dorme quando não há nada aberto. Com as animações do sistema desligadas, ele fica parado em cada pose.
 
 ## O painel de skills
 
